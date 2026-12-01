@@ -1,0 +1,86 @@
+{
+  "dataset_version": "synthetic-v1",
+  "retriever": "token-overlap-v1",
+  "k": 2,
+  "scope": "synthetic English fixtures; no vector model or answer generation",
+  "answerable_count": 4,
+  "hit_at_2": 0.75,
+  "unanswerable_count": 1,
+  "empty_rate_unanswerable": 1.0,
+  "rows": [
+    {
+      "request_id": "request-exact",
+      "message_id": "message-exact",
+      "query": "export records",
+      "expected": [
+        "export"
+      ],
+      "candidates": [
+        {
+          "id": "export",
+          "score": 2,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "hit": true,
+      "empty_for_unanswerable": null
+    },
+    {
+      "request_id": "request-identifier",
+      "message_id": "message-identifier",
+      "query": "CSV",
+      "expected": [
+        "export"
+      ],
+      "candidates": [
+        {
+          "id": "export",
+          "score": 1,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "hit": true,
+      "empty_for_unanswerable": null
+    },
+    {
+      "request_id": "request-paraphrase",
+      "message_id": "message-paraphrase",
+      "query": "download my activity",
+      "expected": [
+        "export"
+      ],
+      "candidates": [],
+      "hit": false,
+      "empty_for_unanswerable": null
+    },
+    {
+      "request_id": "request-password",
+      "message_id": "message-password",
+      "query": "reset password",
+      "expected": [
+        "login"
+      ],
+      "candidates": [
+        {
+          "id": "login",
+          "score": 2,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "hit": true,
+      "empty_for_unanswerable": null
+    },
+    {
+      "request_id": "request-unknown",
+      "message_id": "message-unknown",
+      "query": "billing refund",
+      "expected": [],
+      "candidates": [],
+      "hit": null,
+      "empty_for_unanswerable": true
+    }
+  ]
+}
