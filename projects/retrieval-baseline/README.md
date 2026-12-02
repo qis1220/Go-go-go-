@@ -9,3 +9,9 @@ Fixed fixtures contain five documents and five questions. Four questions have ex
 Candidates are restricted to public, published documents of an explicitly selected version. This is demonstration metadata filtering, not user authentication or authorization. Source IDs use `synthetic:` to avoid suggesting real source ingestion. An empty list cannot distinguish every operational failure in a future live search system; add explicit readiness and error states when integrating one.
 
 Limitations: ASCII tokenization only, no Chinese segmentation, no index lifecycle, synonyms, semantic retrieval, relevance thresholds, confidence estimation, citations in generated answers or live model comparison. Multi-label Recall@K and safety evaluation need additional metrics and datasets. Preserve the failed paraphrase as a regression case; compare a vector or hybrid candidate on the same held-out tasks before making adoption claims.
+
+## Chunk and citation diagnostic
+
+Run `python3 chunks.py` for `results/chunks.json`. One synthetic document is split by lines or paragraphs; the same query, lexical scorer, eligibility rule and top-1 setting are used. The line candidate retains the export instruction but drops its preceding version condition. The paragraph candidate retains both, with a larger character budget. This is a deliberately constructed example, not a general chunk-size benchmark. There are no generated answers or model-based semantic judgments.
+
+Each chunk stores version, scope, publication status and half-open Unicode code-point offsets. `valid_quote` checks exact text/range alignment only. `eligible` applies a fixed demo policy, not real user authorization. Neither check proves that a cited source supports a generated claim. Real documents need immutable source snapshots, identities/hashes, access checks, citation-to-claim review and broader evaluations. Existing retrieval misses remain unchanged.

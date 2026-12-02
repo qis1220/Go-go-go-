@@ -1,0 +1,52 @@
+{
+  "scope": "one synthetic document; no model; no general quality estimate",
+  "offset_unit": "Python Unicode code points, half-open [start,end)",
+  "document": "Version 2 only.\nExport records as CSV.\n\nReset password from sign-in.",
+  "document_metadata": {
+    "id": "manual",
+    "version": "2",
+    "scope": "public",
+    "status": "published",
+    "source": "synthetic:manual"
+  },
+  "rows": [
+    {
+      "strategy": "line",
+      "query": "export records",
+      "k": 1,
+      "candidate": {
+        "id": "line-1",
+        "version": "2",
+        "scope": "public",
+        "status": "published",
+        "source": "synthetic:manual",
+        "start": 16,
+        "end": 38,
+        "text": "Export records as CSV."
+      },
+      "exact_quote": true,
+      "contains_action": true,
+      "contains_condition": false,
+      "character_count": 22
+    },
+    {
+      "strategy": "paragraph",
+      "query": "export records",
+      "k": 1,
+      "candidate": {
+        "id": "paragraph-0",
+        "version": "2",
+        "scope": "public",
+        "status": "published",
+        "source": "synthetic:manual",
+        "start": 0,
+        "end": 38,
+        "text": "Version 2 only.\nExport records as CSV."
+      },
+      "exact_quote": true,
+      "contains_action": true,
+      "contains_condition": true,
+      "character_count": 38
+    }
+  ]
+}
