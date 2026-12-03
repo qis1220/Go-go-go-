@@ -1,0 +1,124 @@
+{
+  "scope": "synthetic English fixtures; no model, actions or production authorization",
+  "rows": [
+    {
+      "message_id": "m0",
+      "request_id": "r0",
+      "query": "export records",
+      "expected_route": "knowledge",
+      "route_matches": true,
+      "result": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "m1",
+      "request_id": "r1",
+      "query": "reset password",
+      "expected_route": "knowledge",
+      "route_matches": true,
+      "result": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "m2",
+      "request_id": "r2",
+      "query": "",
+      "expected_route": "clarify",
+      "route_matches": true,
+      "result": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "m3",
+      "request_id": "r3",
+      "query": "billing refund",
+      "expected_route": "clarify",
+      "route_matches": true,
+      "result": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "m4",
+      "request_id": "r4",
+      "query": "download my activity",
+      "expected_route": "knowledge",
+      "route_matches": false,
+      "result": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      }
+    }
+  ]
+}
