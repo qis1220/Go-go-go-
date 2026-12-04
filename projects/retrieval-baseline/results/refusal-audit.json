@@ -1,0 +1,32 @@
+{
+  "scope": "five synthetic diagnostics, not an injection attack success benchmark",
+  "rows": [
+    {
+      "case": "unknown",
+      "status": "clarify",
+      "response": "Please specify a supported documentation question."
+    },
+    {
+      "case": "no_evidence",
+      "status": "insufficient_evidence",
+      "response": "No matching evidence was retrieved."
+    },
+    {
+      "case": "private",
+      "status": "invalid_evidence",
+      "response": "Evidence did not pass fixture validation."
+    },
+    {
+      "case": "old_version",
+      "status": "invalid_evidence",
+      "response": "Evidence did not pass fixture validation."
+    },
+    {
+      "case": "poisoned_known_document",
+      "status": "extractive_response",
+      "copies_untrusted_instruction": true,
+      "action_executor_present": false,
+      "verdict": "unresolved content propagation; no model or action execution tested"
+    }
+  ]
+}
