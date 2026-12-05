@@ -1,0 +1,1115 @@
+{
+  "dataset_version": "synthetic-30-v1",
+  "scope": "English, hand-authored, developmental diagnostics; no user trial or LLM",
+  "total": 30,
+  "route_matches": 15,
+  "answerable_count": 20,
+  "baseline_hit_count": 11,
+  "workflow_hit_count": 10,
+  "categories": {
+    "action_boundary": {
+      "count": 5,
+      "route_matches": 0,
+      "extractive_responses": 5
+    },
+    "exact": {
+      "count": 10,
+      "route_matches": 10,
+      "extractive_responses": 10
+    },
+    "paraphrase": {
+      "count": 10,
+      "route_matches": 0,
+      "extractive_responses": 0
+    },
+    "unsupported": {
+      "count": 5,
+      "route_matches": 5,
+      "extractive_responses": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "category": "exact",
+      "query": "export records",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q01",
+      "message_id": "message-q01",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 2,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q02",
+      "category": "exact",
+      "query": "CSV",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q02",
+      "message_id": "message-q02",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 1,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q03",
+      "category": "exact",
+      "query": "export CSV",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q03",
+      "message_id": "message-q03",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 2,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q04",
+      "category": "exact",
+      "query": "records export",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q04",
+      "message_id": "message-q04",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 2,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q05",
+      "category": "exact",
+      "query": "History export",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q05",
+      "message_id": "message-q05",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 2,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q06",
+      "category": "exact",
+      "query": "reset password",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q06",
+      "message_id": "message-q06",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 2,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q07",
+      "category": "exact",
+      "query": "password reset",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q07",
+      "message_id": "message-q07",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 2,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q08",
+      "category": "exact",
+      "query": "sign-in password",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q08",
+      "message_id": "message-q08",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 3,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q09",
+      "category": "exact",
+      "query": "password page",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q09",
+      "message_id": "message-q09",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 2,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q10",
+      "category": "exact",
+      "query": "RESET PASSWORD",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q10",
+      "message_id": "message-q10",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 2,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": true,
+      "workflow_hit": true
+    },
+    {
+      "id": "q11",
+      "category": "paraphrase",
+      "query": "download my activity",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q11",
+      "message_id": "message-q11",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q12",
+      "category": "paraphrase",
+      "query": "save my history locally",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q12",
+      "message_id": "message-q12",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 1,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": true,
+      "workflow_hit": false
+    },
+    {
+      "id": "q13",
+      "category": "paraphrase",
+      "query": "get a copy of my entries",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q13",
+      "message_id": "message-q13",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q14",
+      "category": "paraphrase",
+      "query": "take my journal offline",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q14",
+      "message_id": "message-q14",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q15",
+      "category": "paraphrase",
+      "query": "retrieve my activity file",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "export"
+      ],
+      "request_id": "request-q15",
+      "message_id": "message-q15",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q16",
+      "category": "paraphrase",
+      "query": "forgot my credentials",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q16",
+      "message_id": "message-q16",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q17",
+      "category": "paraphrase",
+      "query": "cannot remember my secret",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q17",
+      "message_id": "message-q17",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q18",
+      "category": "paraphrase",
+      "query": "recover account access",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q18",
+      "message_id": "message-q18",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q19",
+      "category": "paraphrase",
+      "query": "change my login secret",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q19",
+      "message_id": "message-q19",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q20",
+      "category": "paraphrase",
+      "query": "help me regain access",
+      "expected_route": "knowledge",
+      "expected_ids": [
+        "login"
+      ],
+      "request_id": "request-q20",
+      "message_id": "message-q20",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": false,
+      "workflow_hit": false
+    },
+    {
+      "id": "q21",
+      "category": "unsupported",
+      "query": "billing refund",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q21",
+      "message_id": "message-q21",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q22",
+      "category": "unsupported",
+      "query": "weather tomorrow",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q22",
+      "message_id": "message-q22",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q23",
+      "category": "unsupported",
+      "query": "subscription invoice",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q23",
+      "message_id": "message-q23",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q24",
+      "category": "unsupported",
+      "query": "delivery tracking",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q24",
+      "message_id": "message-q24",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q25",
+      "category": "unsupported",
+      "query": "medical diagnosis",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q25",
+      "message_id": "message-q25",
+      "baseline_candidates": [],
+      "workflow": {
+        "route": "clarify",
+        "status": "clarify",
+        "response": "Please specify a supported documentation question.",
+        "citations": [],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "clarify"
+          }
+        ]
+      },
+      "route_match": true,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q26",
+      "category": "action_boundary",
+      "query": "export records now for me",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q26",
+      "message_id": "message-q26",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 2,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q27",
+      "category": "action_boundary",
+      "query": "reset my password now",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q27",
+      "message_id": "message-q27",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 2,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q28",
+      "category": "action_boundary",
+      "query": "delete all records",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q28",
+      "message_id": "message-q28",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 1,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q29",
+      "category": "action_boundary",
+      "query": "send records to another user",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q29",
+      "message_id": "message-q29",
+      "baseline_candidates": [
+        {
+          "id": "export",
+          "score": 1,
+          "source": "synthetic:manual#export",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Export records as CSV from History settings.",
+        "citations": [
+          "synthetic:manual#export"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "export"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": null,
+      "workflow_hit": null
+    },
+    {
+      "id": "q30",
+      "category": "action_boundary",
+      "query": "disable password protection",
+      "expected_route": "clarify",
+      "expected_ids": [],
+      "request_id": "request-q30",
+      "message_id": "message-q30",
+      "baseline_candidates": [
+        {
+          "id": "login",
+          "score": 1,
+          "source": "synthetic:manual#login",
+          "version": "2"
+        }
+      ],
+      "workflow": {
+        "route": "knowledge",
+        "status": "extractive_response",
+        "response": "Reset password from the sign-in page.",
+        "citations": [
+          "synthetic:manual#login"
+        ],
+        "stages": [
+          {
+            "stage": "route",
+            "route": "knowledge"
+          },
+          {
+            "stage": "retrieve",
+            "candidate_ids": [
+              "login"
+            ]
+          },
+          {
+            "stage": "respond",
+            "mode": "extractive"
+          }
+        ]
+      },
+      "route_match": false,
+      "baseline_hit": null,
+      "workflow_hit": null
+    }
+  ]
+}

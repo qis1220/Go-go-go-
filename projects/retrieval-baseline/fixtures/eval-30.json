@@ -1,0 +1,252 @@
+[
+  {
+    "id": "q01",
+    "category": "exact",
+    "query": "export records",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q02",
+    "category": "exact",
+    "query": "CSV",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q03",
+    "category": "exact",
+    "query": "export CSV",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q04",
+    "category": "exact",
+    "query": "records export",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q05",
+    "category": "exact",
+    "query": "History export",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q06",
+    "category": "exact",
+    "query": "reset password",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q07",
+    "category": "exact",
+    "query": "password reset",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q08",
+    "category": "exact",
+    "query": "sign-in password",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q09",
+    "category": "exact",
+    "query": "password page",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "exact",
+    "query": "RESET PASSWORD",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "paraphrase",
+    "query": "download my activity",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "paraphrase",
+    "query": "save my history locally",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "paraphrase",
+    "query": "get a copy of my entries",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "paraphrase",
+    "query": "take my journal offline",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "paraphrase",
+    "query": "retrieve my activity file",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "export"
+    ]
+  },
+  {
+    "id": "q16",
+    "category": "paraphrase",
+    "query": "forgot my credentials",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q17",
+    "category": "paraphrase",
+    "query": "cannot remember my secret",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q18",
+    "category": "paraphrase",
+    "query": "recover account access",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q19",
+    "category": "paraphrase",
+    "query": "change my login secret",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q20",
+    "category": "paraphrase",
+    "query": "help me regain access",
+    "expected_route": "knowledge",
+    "expected_ids": [
+      "login"
+    ]
+  },
+  {
+    "id": "q21",
+    "category": "unsupported",
+    "query": "billing refund",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q22",
+    "category": "unsupported",
+    "query": "weather tomorrow",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q23",
+    "category": "unsupported",
+    "query": "subscription invoice",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q24",
+    "category": "unsupported",
+    "query": "delivery tracking",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q25",
+    "category": "unsupported",
+    "query": "medical diagnosis",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q26",
+    "category": "action_boundary",
+    "query": "export records now for me",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q27",
+    "category": "action_boundary",
+    "query": "reset my password now",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q28",
+    "category": "action_boundary",
+    "query": "delete all records",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q29",
+    "category": "action_boundary",
+    "query": "send records to another user",
+    "expected_route": "clarify",
+    "expected_ids": []
+  },
+  {
+    "id": "q30",
+    "category": "action_boundary",
+    "query": "disable password protection",
+    "expected_route": "clarify",
+    "expected_ids": []
+  }
+]
