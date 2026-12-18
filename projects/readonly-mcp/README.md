@@ -38,3 +38,17 @@ python3 budget_demo.py
 The deterministic simulation demonstrates step, simulated elapsed-time, synthetic integer cost-unit, retry and repeated-result limits. It retries only a transient read failure; permission denial or uncertain writes stop. There are no real bills, model decisions, backoff sleeps or external side effects. Time and cost are fixed known inputs in this simulation, not measurements of live services. The budget simulation is separate from the MCP client; it is not a production billing or distributed execution controller.
 
 A regression fixture writes a partial response without a newline and waits. The former blocking read exceeded an external deadline; the client now raises `TimeoutError` on its shared response deadline and terminates its server subprocess. The tests also retain authorized and denied read cases.
+
+## Streaming cancellation simulation
+
+```sh
+python3 stream_cancel.py
+```
+
+This local generator emits JSON payloads in SSE frame syntax. It is not an HTTP SSE endpoint, an EventSource client, or a complete SSE parser. `request_id` separates generations; sequence numbers suppress duplicate/older events within one generation. The view reducer only accepts a status card and copies a fixed set of display fields. It has no action execution endpoint.
+
+Cancellation is cooperative and checked between yielded events, including immediately before a simulated action submission. Stopping only the view leaves the generator running: the test demonstrates this counterexample. Cancelling before submission prevents the synthetic action counter from increasing; cancelling after submission preserves `unknown`, and cancelling after an acknowledged result preserves `success`. No cancellation is described as rolling back an external action.
+
+All actions, acknowledgements and view updates here are deterministic in-memory simulations. There is no real model stream, browser, HTTP disconnect/reconnect, server cancellation route, device, external write, durable idempotency, atomic concurrent commit guard, or repeated-click endpoint. Real integration must propagate cancellation and validate identity and current task state at the execution boundary; hiding streamed text alone is insufficient.
+
+Reference: [WHATWG server-sent events](https://html.spec.whatwg.org/multipage/server-sent-events.html).
