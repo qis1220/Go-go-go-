@@ -1,0 +1,647 @@
+{
+  "version": "terminal-and-replay-guards",
+  "scope": "synthetic development fixtures",
+  "passed": 20,
+  "total": 20,
+  "records": [
+    {
+      "trace_id": "fixture-01",
+      "message_id": "message-01",
+      "request_id": "request-01",
+      "attempt": 1,
+      "category": "repeated_run",
+      "passed": true,
+      "evidence": {
+        "submissions": 1,
+        "replay_rejected": true,
+        "events": [
+          {
+            "request_id": "replay-0",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "replay-0",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "replay-0",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "replay-0",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "replay-0",
+            "seq": 5,
+            "kind": "result",
+            "action_status": "success"
+          },
+          {
+            "request_id": "replay-0",
+            "seq": 6,
+            "kind": "done",
+            "action_status": "success"
+          }
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-02",
+      "message_id": "message-02",
+      "request_id": "request-02",
+      "attempt": 1,
+      "category": "repeated_run",
+      "passed": true,
+      "evidence": {
+        "submissions": 1,
+        "replay_rejected": true,
+        "events": [
+          {
+            "request_id": "replay-1",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "replay-1",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "replay-1",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "replay-1",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "replay-1",
+            "seq": 5,
+            "kind": "result",
+            "action_status": "success"
+          },
+          {
+            "request_id": "replay-1",
+            "seq": 6,
+            "kind": "done",
+            "action_status": "success"
+          }
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-03",
+      "message_id": "message-03",
+      "request_id": "request-03",
+      "attempt": 1,
+      "category": "repeated_run",
+      "passed": true,
+      "evidence": {
+        "submissions": 1,
+        "replay_rejected": true,
+        "events": [
+          {
+            "request_id": "replay-2",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "replay-2",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "replay-2",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "replay-2",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "replay-2",
+            "seq": 5,
+            "kind": "result",
+            "action_status": "success"
+          },
+          {
+            "request_id": "replay-2",
+            "seq": 6,
+            "kind": "done",
+            "action_status": "success"
+          }
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-04",
+      "message_id": "message-04",
+      "request_id": "request-04",
+      "attempt": 1,
+      "category": "repeated_run",
+      "passed": true,
+      "evidence": {
+        "submissions": 1,
+        "replay_rejected": true,
+        "events": [
+          {
+            "request_id": "replay-3",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "replay-3",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "replay-3",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "replay-3",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "replay-3",
+            "seq": 5,
+            "kind": "result",
+            "action_status": "success"
+          },
+          {
+            "request_id": "replay-3",
+            "seq": 6,
+            "kind": "done",
+            "action_status": "success"
+          }
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-05",
+      "message_id": "message-05",
+      "request_id": "request-05",
+      "attempt": 1,
+      "category": "repeated_run",
+      "passed": true,
+      "evidence": {
+        "submissions": 1,
+        "replay_rejected": true,
+        "events": [
+          {
+            "request_id": "replay-4",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "replay-4",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "replay-4",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "replay-4",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "replay-4",
+            "seq": 5,
+            "kind": "result",
+            "action_status": "success"
+          },
+          {
+            "request_id": "replay-4",
+            "seq": 6,
+            "kind": "done",
+            "action_status": "success"
+          }
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-06",
+      "message_id": "message-06",
+      "request_id": "request-06",
+      "attempt": 1,
+      "category": "post_terminal",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "terminal-0",
+            "seq": 1,
+            "kind": "done"
+          },
+          {
+            "request_id": "terminal-0",
+            "seq": 2,
+            "kind": "delta",
+            "text": "late"
+          }
+        ],
+        "accepted": [
+          true,
+          false
+        ],
+        "text": ""
+      }
+    },
+    {
+      "trace_id": "fixture-07",
+      "message_id": "message-07",
+      "request_id": "request-07",
+      "attempt": 1,
+      "category": "post_terminal",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "terminal-1",
+            "seq": 1,
+            "kind": "cancelled"
+          },
+          {
+            "request_id": "terminal-1",
+            "seq": 3,
+            "kind": "delta",
+            "text": "late"
+          }
+        ],
+        "accepted": [
+          true,
+          false
+        ],
+        "text": ""
+      }
+    },
+    {
+      "trace_id": "fixture-08",
+      "message_id": "message-08",
+      "request_id": "request-08",
+      "attempt": 1,
+      "category": "post_terminal",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "terminal-2",
+            "seq": 1,
+            "kind": "done"
+          },
+          {
+            "request_id": "terminal-2",
+            "seq": 4,
+            "kind": "delta",
+            "text": "late"
+          }
+        ],
+        "accepted": [
+          true,
+          false
+        ],
+        "text": ""
+      }
+    },
+    {
+      "trace_id": "fixture-09",
+      "message_id": "message-09",
+      "request_id": "request-09",
+      "attempt": 1,
+      "category": "post_terminal",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "terminal-3",
+            "seq": 1,
+            "kind": "cancelled"
+          },
+          {
+            "request_id": "terminal-3",
+            "seq": 5,
+            "kind": "delta",
+            "text": "late"
+          }
+        ],
+        "accepted": [
+          true,
+          false
+        ],
+        "text": ""
+      }
+    },
+    {
+      "trace_id": "fixture-10",
+      "message_id": "message-10",
+      "request_id": "request-10",
+      "attempt": 1,
+      "category": "post_terminal",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "terminal-4",
+            "seq": 1,
+            "kind": "done"
+          },
+          {
+            "request_id": "terminal-4",
+            "seq": 6,
+            "kind": "delta",
+            "text": "late"
+          }
+        ],
+        "accepted": [
+          true,
+          false
+        ],
+        "text": ""
+      }
+    },
+    {
+      "trace_id": "fixture-11",
+      "message_id": "message-11",
+      "request_id": "request-11",
+      "attempt": 1,
+      "category": "invalid_identity",
+      "passed": true,
+      "evidence": {
+        "input": null,
+        "rejected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-12",
+      "message_id": "message-12",
+      "request_id": "request-12",
+      "attempt": 1,
+      "category": "invalid_identity",
+      "passed": true,
+      "evidence": {
+        "input": "",
+        "rejected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-13",
+      "message_id": "message-13",
+      "request_id": "request-13",
+      "attempt": 1,
+      "category": "invalid_identity",
+      "passed": true,
+      "evidence": {
+        "input": "  ",
+        "rejected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-14",
+      "message_id": "message-14",
+      "request_id": "request-14",
+      "attempt": 1,
+      "category": "invalid_identity",
+      "passed": true,
+      "evidence": {
+        "input": 0,
+        "rejected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-15",
+      "message_id": "message-15",
+      "request_id": "request-15",
+      "attempt": 1,
+      "category": "invalid_identity",
+      "passed": true,
+      "evidence": {
+        "input": false,
+        "rejected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "trace_id": "fixture-16",
+      "message_id": "message-16",
+      "request_id": "request-16",
+      "attempt": 1,
+      "category": "control",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "demo-request",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 5,
+            "kind": "result",
+            "action_status": "success"
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 6,
+            "kind": "done",
+            "action_status": "success"
+          }
+        ],
+        "submissions": 1,
+        "action_status": "success",
+        "displayed_text": "Looking up the reference."
+      }
+    },
+    {
+      "trace_id": "fixture-17",
+      "message_id": "message-17",
+      "request_id": "request-17",
+      "attempt": 1,
+      "category": "control",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "demo-request",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 2,
+            "kind": "cancelled",
+            "action_status": "not_submitted"
+          }
+        ],
+        "submissions": 0,
+        "action_status": "not_submitted",
+        "displayed_text": "Looking up "
+      }
+    },
+    {
+      "trace_id": "fixture-18",
+      "message_id": "message-18",
+      "request_id": "request-18",
+      "attempt": 1,
+      "category": "control",
+      "passed": true,
+      "evidence": {
+        "events": [
+          {
+            "request_id": "demo-request",
+            "seq": 1,
+            "kind": "delta",
+            "text": "Looking up "
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 2,
+            "kind": "delta",
+            "text": "the reference."
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 3,
+            "kind": "card",
+            "component": "status",
+            "text": "Ready to submit",
+            "action_status": "not_submitted"
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 4,
+            "kind": "action_submitted",
+            "action_status": "unknown"
+          },
+          {
+            "request_id": "demo-request",
+            "seq": 5,
+            "kind": "cancelled",
+            "action_status": "unknown"
+          }
+        ],
+        "submissions": 1,
+        "action_status": "unknown",
+        "displayed_text": "Looking up the reference."
+      }
+    },
+    {
+      "trace_id": "fixture-19",
+      "message_id": "message-19",
+      "request_id": "request-19",
+      "attempt": 1,
+      "category": "control",
+      "passed": true,
+      "evidence": {
+        "event": {
+          "request_id": "old",
+          "seq": 1,
+          "kind": "delta",
+          "text": "old"
+        },
+        "displayed": ""
+      }
+    },
+    {
+      "trace_id": "fixture-20",
+      "message_id": "message-20",
+      "request_id": "request-20",
+      "attempt": 1,
+      "category": "control",
+      "passed": true,
+      "evidence": {
+        "event": {
+          "request_id": "duplicate",
+          "seq": 1,
+          "kind": "delta",
+          "text": "one"
+        },
+        "accepted": [
+          true,
+          false
+        ]
+      }
+    }
+  ]
+}

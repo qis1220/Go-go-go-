@@ -6,6 +6,11 @@ from dataclasses import dataclass
 import json
 
 
+def validate_request_id(value):
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError('request_id must be a nonempty string')
+
+
 def sse(event):
     """Format one JSON event; each frame terminates with a blank line."""
     return 'id: {}\nevent: {}\ndata: {}\n\n'.format(
@@ -20,6 +25,10 @@ class Job:
     submissions: int = 0
     seq: int = 0
 
+    def __post_init__(self):
+        validate_request_id(self.request_id)
+        self._started = False
+
     def cancel(self):
         self.cancelled = True
 
@@ -31,6 +40,9 @@ class Job:
         return self.event('cancelled', action_status=self.action_status)
 
     def run(self):
+        if self._started:
+            raise RuntimeError('job already started')
+        self._started = True
         # Checks happen after each yield when the consumer resumes this generator.
         for text in ('Looking up ', 'the reference.'):
             if self.cancelled:
@@ -62,6 +74,8 @@ class Job:
 class View:
     """Minimal view reducer: generation filtering, duplicate suppression, allowlist."""
     def __init__(self, request_id):
+        validate_request_id(request_id)
+        self.terminal = False
         self.request_id = request_id
         self.last_seq = 0
         self.cancelled = False
@@ -72,7 +86,7 @@ class View:
         self.cancelled = True
 
     def apply(self, event):
-        if not isinstance(event, dict) or self.cancelled or event.get('request_id') != self.request_id:
+        if not isinstance(event, dict) or self.cancelled or self.terminal or event.get('request_id') != self.request_id:
             return False
         seq = event.get('seq')
         if isinstance(seq, bool) or not isinstance(seq, int) or seq <= self.last_seq:
@@ -89,6 +103,8 @@ class View:
             self.cards.append({'component': 'status', 'text': event['text'], 'action_status': event['action_status']})
         elif kind not in {'action_submitted', 'result', 'done', 'cancelled'}:
             return False
+        if kind in {'done', 'cancelled'}:
+            self.terminal = True
         self.last_seq = seq
         return True
 

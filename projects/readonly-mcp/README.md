@@ -52,3 +52,17 @@ Cancellation is cooperative and checked between yielded events, including immedi
 All actions, acknowledgements and view updates here are deterministic in-memory simulations. There is no real model stream, browser, HTTP disconnect/reconnect, server cancellation route, device, external write, durable idempotency, atomic concurrent commit guard, or repeated-click endpoint. Real integration must propagate cancellation and validate identity and current task state at the execution boundary; hiding streamed text alone is insufficient.
 
 Reference: [WHATWG server-sent events](https://html.spec.whatwg.org/multipage/server-sent-events.html).
+
+### Trace regression fixtures
+
+The streaming simulator rejects a repeated run on the same job, ignores events after
+`done`/`cancelled`, and requires a nonempty string request identifier. These are
+in-process lifecycle guards, not authentication or durable idempotency.
+
+Run `python3 trace_regression.py --version local` from this directory. The
+`evaluations/trace-before.json` and `trace-after.json` snapshots contain the same
+20 synthetic development fixtures (three failure groups plus five controls).
+The baseline is commit `da42ecf`; it passes 5/20, while the repaired version passes
+20/20. Repeated variants diagnose these particular bugs; they do not estimate
+production failure rates. This serial simulation does not test thread safety,
+process restarts, real HTTP streams, a model, or external tool effects.
